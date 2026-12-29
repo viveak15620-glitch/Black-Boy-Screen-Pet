@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Black Boy</title>
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">
+{ "imports": { "three": "../node_modules/three/build/three.module.js", "three/addons/": "../node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<canvas id="fx"></canvas>
+<div id="bubble">
+  <!-- Fluffy cloud: overlapping soft bumps, warm gradient, inner glow,
+       little tail puffs toward the head. Stretches with the text. -->
+  <svg id="bubble-cloud" viewBox="0 0 340 215" preserveAspectRatio="none" aria-hidden="true">
+    <!-- FINAL 38: white halo + black outline, visible on any bg -->
+    <path fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linejoin="round" opacity="0.9" d="M64 146
+      C34 146 20 124 28 104 C33 91 44 83 56 81
+      C56 58 76 42 98 46 C108 26 136 16 158 26
+      C174 10 204 10 220 26 C244 16 270 30 274 54
+      C294 56 308 72 304 90 C318 104 314 126 296 135
+      C288 152 268 158 250 152 C236 166 212 168 196 158
+      C180 170 156 170 142 158 C124 168 98 164 88 152
+      C80 148 72 147 64 146 Z"/>
+    <path fill="none" stroke="#111111" stroke-width="3.2" stroke-linejoin="round" d="M64 146
+      C34 146 20 124 28 104 C33 91 44 83 56 81
+      C56 58 76 42 98 46 C108 26 136 16 158 26
+      C174 10 204 10 220 26 C244 16 270 30 274 54
+      C294 56 308 72 304 90 C318 104 314 126 296 135
+      C288 152 268 158 250 152 C236 166 212 168 196 158
+      C180 170 156 170 142 158 C124 168 98 164 88 152
+      C80 148 72 147 64 146 Z"/>
+    <g fill="none" stroke="#ffffff" stroke-width="6.5" opacity="0.9">
+      <circle cx="170" cy="186" r="12"/>
+      <circle cx="170" cy="205" r="7"/>
+    </g>
+    <g fill="none" stroke="#111111" stroke-width="2.8">
+      <circle cx="170" cy="186" r="12"/>
+      <circle cx="170" cy="205" r="7"/>
+    </g>
+  </svg>
+  <span id="bubble-text"></span>
+</div>
+<div id="emotes"></div>
+<div id="debug" style="display:none"></div>
+<script type="module" src="renderer.js"></script>
+</body>
+</html>
