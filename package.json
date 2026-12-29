@@ -1,0 +1,76 @@
+{
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "description": "Black Boy \u2014 a cute 3D screen pet for macOS",
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^26.18.0"
+  },
+  "main": "src/main.js",
+  "name": "black-boy-pet",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test-startup.mjs && node test-sleep.mjs && node test-couple.mjs && node test-world.mjs && node test-interaction.mjs && node test-emotes.mjs",
+    "pack": "electron-builder --mac dmg zip"
+  },
+  "type": "module",
+  "version": "9.13.0",
+  "productName": "Black Boy",
+  "build": {
+    "appId": "com.harsh.blackboy",
+    "productName": "Black Boy",
+    "files": [
+      "src/**/*",
+      "assets/boy-small.glb",
+      "assets/girl-small.glb",
+      "assets/tree.png",
+      "assets/crack.png",
+      "assets/icon.png",
+      "package.json",
+      "assets/snowman.png",
+      "assets/table.png",
+      "assets/house.png",
+      "assets/aunty.png",
+      "assets/boy-v3-light.glb",
+      "assets/girl-v3-light.glb",
+      "assets/santa-light.glb",
+      "assets/reindeer-light.glb",
+      "assets/sleigh-light.glb"
+    ],
+    "mac": {
+      "category": "public.app-category.entertainment",
+      "icon": "assets/icon.png",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ]
+    },
+    "dmg": {
+      "title": "Black Boy"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.png"
+    }
+  }
+}
